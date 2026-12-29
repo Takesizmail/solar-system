@@ -6,6 +6,7 @@
   "license": "MIT",
   "scripts": {
     "start": "node app.js",
+    "dev": "node --import ./test-setup.mjs app.js",
     "test": "mocha app-test.js --timeout 10000 --reporter mocha-junit-reporter --exit",
     "coverage": "nyc --reporter cobertura --reporter lcov --reporter text --reporter json-summary  mocha app-test.js --timeout 10000  --exit"
   },
@@ -23,6 +24,7 @@
   "devDependencies": {
     "chai": "*",
     "chai-http": "*",
-    "mocha": "*"
+    "mocha": "*",
+    "mongodb-memory-server": "^10.4.3"
   }
 }

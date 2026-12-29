@@ -42,6 +42,12 @@ If the installation was successful, you should be able to run the following comm
     $ npm run coverage
 
 ## Run Application
+With a temporary in-memory MongoDB (local development):
+
+    $ npm run dev
+
+With your own MongoDB (requires `MONGO_URI`, and `MONGO_USERNAME` / `MONGO_PASSWORD` if it uses authentication):
+
     $ npm start
 
 ## Access Application on Browser
