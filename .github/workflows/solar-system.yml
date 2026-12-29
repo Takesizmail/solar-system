@@ -25,3 +25,11 @@ jobs:
 
       - name: Unit Testing
         run: npm test
+
+      - name: Archive Test Results
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: Mocha-Test-Result
+          path: test-results.xml
+          if-no-files-found: error
